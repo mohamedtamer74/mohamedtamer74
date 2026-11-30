@@ -1,18 +1,21 @@
-<h1 align="center">Mohamed Tamer</h1>
-<p align="center"><strong>Backend .NET Developer</strong></p>
+![Mohamed Tamer — Backend .NET Developer](./github-profile-banner.png)
+
 <p align="center">I build APIs and business applications for delivery, inventory, and service operations.</p>
 <p align="center">
-  <a href="https://mohamedtamer.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/mohamedtamer74/">LinkedIn</a>
+  <a href="https://mohamedtamer.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5636A0?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/mohamedtamer74/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-145D74?style=for-the-badge"></a>
 </p>
-
----
 
 ## Technical skills
 
-- **Backend & architecture** · `C#` · `.NET` · `ASP.NET Core Web API` · `ASP.NET Core MVC` · `Clean Architecture`
-- **Data access & storage** · `EF Core` · `Dapper` · `SQL Server`
-- **Frontend** · `TypeScript` · `Angular` · `React` · `Next.js`
+**Backend & architecture**  
+![C#](https://img.shields.io/badge/C%23-5636A0?style=for-the-badge) ![.NET](https://img.shields.io/badge/.NET-5636A0?style=for-the-badge) ![ASP.NET Core Web API](https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-5636A0?style=for-the-badge) ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-5636A0?style=for-the-badge) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-5636A0?style=for-the-badge)
+
+**Data access & storage**  
+![EF Core](https://img.shields.io/badge/EF%20Core-145D74?style=for-the-badge) ![Dapper](https://img.shields.io/badge/Dapper-145D74?style=for-the-badge) ![SQL Server](https://img.shields.io/badge/SQL%20Server-145D74?style=for-the-badge)
+
+**Frontend**  
+![TypeScript](https://img.shields.io/badge/TypeScript-294B88?style=for-the-badge) ![Angular](https://img.shields.io/badge/Angular-294B88?style=for-the-badge) ![React](https://img.shields.io/badge/React-294B88?style=for-the-badge) ![Next.js](https://img.shields.io/badge/Next.js-294B88?style=for-the-badge)
 
 ## Featured projects
 
