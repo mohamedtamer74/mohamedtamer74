@@ -1,7 +1,7 @@
 ![Mohamed Tamer — Backend .NET Developer](./github-profile-banner.png)
 
 <p align="center">I build ASP.NET Core applications and APIs for delivery and order management, inventory tracking, and clinic operations. I apply SOLID principles and design patterns to keep business logic maintainable.</p>
-<p align="center">I’ve also built two projects with Angular.</p>
+<p align="center">I’ve also built projects with Angular.</p>
 <p align="center">
   <a href="https://mohamedtamer.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5636A0?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/mohamedtamer74/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-145D74?style=for-the-badge"></a>
