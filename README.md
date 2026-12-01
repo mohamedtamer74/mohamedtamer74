@@ -40,7 +40,7 @@ My backend contributions to an inventory and invoicing system for a mobile repai
 
 ### Waslha · Delivery management platform
 
-**Solo backend** · ASP.NET Core 8 · Angular 19
+**Backend** · ASP.NET Core 8 · Angular 19
 
 Tracks orders, returns, wallets, and settlements across merchant, courier, admin, and accounting workspaces.
 
