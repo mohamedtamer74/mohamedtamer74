@@ -48,7 +48,7 @@ Tracks orders, returns, wallets, and settlements across merchant, courier, admin
 
 ---
 
-### Clinic · Clinic management app
+### Clinic · Clinic management
 
 **Freelance full stack** · ASP.NET Core MVC · EF Core · SQL Server
 
