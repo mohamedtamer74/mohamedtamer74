@@ -26,10 +26,10 @@
 
 ## Featured projects
 
-### [MobileFix](https://github.com/mohamedtamer74/MobileFix) · Repair shop API
+### [MobileFix](https://github.com/mohamedtamer74/MobileFix) · Inventory & invoicing
 
-Manages devices, spare parts, stock, repair jobs, and sales for a mobile repair shop chain.  
-**Stack** · ASP.NET Core Web API, EF Core, Dapper
+**My contribution** · Developed backend workflows for purchasing, sales, and returns. Implemented inventory calculations and stocktaking.  
+**Stack** · ASP.NET Core Web API, EF Core, Unit of Work
 
 ### [Waslha](https://github.com/mohamedtamer74/Waslha) · Delivery management platform
 
@@ -40,8 +40,3 @@ Tracks orders, returns, wallets, and settlements across merchant, courier, admin
 
 Supports appointment booking, reception check-in, doctor queues, prescriptions, and billing.  
 **Stack** · ASP.NET Core MVC, EF Core, SQL Server
-
-### [FlafelLebnan](https://github.com/mohamedtamer74/FlafelLebnan) · Restaurant ordering frontend
-
-Provides a customer menu and cart, plus a dashboard for managing branches, meals, and orders.  
-**Stack** · Next.js 15, React 19, TypeScript
