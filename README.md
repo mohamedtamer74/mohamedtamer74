@@ -55,3 +55,20 @@ Tracks orders, returns, wallets, and settlements across merchant, courier, admin
 Supports appointment booking, reception check-in, doctor queues, prescriptions, and billing.
 
 [![View Clinic on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Clinic)
+
+## Experience
+
+### Backend .NET Developer · El-Mahd Tech Company
+
+![Aug 2024 – Oct 2025](https://img.shields.io/badge/Aug%202024%20%E2%80%93%20Oct%202025-4F46A0?style=flat&logoColor=white)
+
+Built REST APIs and backend modules for inventory and invoicing, restaurant ordering, ride-hailing, and delivery.
+
+## Education
+
+### B.Sc. in Mathematics and Computer Science
+
+![2020 – 2024](https://img.shields.io/badge/2020%20%E2%80%93%202024-145D74?style=flat&logoColor=white)
+
+**Overall grade** · Very Good  
+**Graduation project** · Pet Store (Excellent)
