@@ -9,11 +9,20 @@
 
 ## Technical skills
 
-- **Backend** — C#, ASP.NET Core Web API, ASP.NET Core MVC, RESTful APIs, JWT, ASP.NET Core Identity, SignalR, GraphQL.
-- **Architecture** — Clean Architecture, Repository Pattern, Specification Pattern, Unit of Work, OOP, SOLID Principles, Design Patterns.
-- **Data** — SQL Server, Entity Framework Core (EF Core), LINQ, ADO.NET, Stored Procedures.
-- **Frontend** — HTML, CSS, JavaScript, TypeScript, jQuery, AJAX, Bootstrap, Angular.
-- **Tools** — Git, GitHub, Docker.
+**Backend**  
+![C#](https://img.shields.io/badge/C%23-5636A0?style=for-the-badge) ![ASP.NET Core Web API](https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-5636A0?style=for-the-badge) ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-5636A0?style=for-the-badge) ![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-5636A0?style=for-the-badge) ![JWT](https://img.shields.io/badge/JWT-5636A0?style=for-the-badge) ![ASP.NET Core Identity](https://img.shields.io/badge/ASP.NET%20Core%20Identity-5636A0?style=for-the-badge) ![SignalR](https://img.shields.io/badge/SignalR-5636A0?style=for-the-badge) ![GraphQL](https://img.shields.io/badge/GraphQL-5636A0?style=for-the-badge)
+
+**Architecture**  
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-5636A0?style=for-the-badge) ![Repository Pattern](https://img.shields.io/badge/Repository%20Pattern-5636A0?style=for-the-badge) ![Specification Pattern](https://img.shields.io/badge/Specification%20Pattern-5636A0?style=for-the-badge) ![Unit of Work](https://img.shields.io/badge/Unit%20of%20Work-5636A0?style=for-the-badge) ![OOP](https://img.shields.io/badge/OOP-5636A0?style=for-the-badge) ![SOLID Principles](https://img.shields.io/badge/SOLID%20Principles-5636A0?style=for-the-badge) ![Design Patterns](https://img.shields.io/badge/Design%20Patterns-5636A0?style=for-the-badge)
+
+**Data**  
+![SQL Server](https://img.shields.io/badge/SQL%20Server-145D74?style=for-the-badge) ![Entity Framework Core (EF Core)](https://img.shields.io/badge/Entity%20Framework%20Core%20(EF%20Core)-145D74?style=for-the-badge) ![LINQ](https://img.shields.io/badge/LINQ-145D74?style=for-the-badge) ![ADO.NET](https://img.shields.io/badge/ADO.NET-145D74?style=for-the-badge) ![Stored Procedures](https://img.shields.io/badge/Stored%20Procedures-145D74?style=for-the-badge)
+
+**Frontend**  
+![HTML](https://img.shields.io/badge/HTML-294B88?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-294B88?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-294B88?style=for-the-badge) ![TypeScript](https://img.shields.io/badge/TypeScript-294B88?style=for-the-badge) ![jQuery](https://img.shields.io/badge/jQuery-294B88?style=for-the-badge) ![AJAX](https://img.shields.io/badge/AJAX-294B88?style=for-the-badge) ![Bootstrap](https://img.shields.io/badge/Bootstrap-294B88?style=for-the-badge) ![Angular](https://img.shields.io/badge/Angular-294B88?style=for-the-badge)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-286249?style=for-the-badge) ![GitHub](https://img.shields.io/badge/GitHub-286249?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-286249?style=for-the-badge)
 
 ## Featured projects
 
