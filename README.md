@@ -9,17 +9,11 @@
 
 ## Technical skills
 
-**Backend & architecture**  
-![C#](https://img.shields.io/badge/C%23-5636A0?style=for-the-badge) ![.NET](https://img.shields.io/badge/.NET-5636A0?style=for-the-badge) ![ASP.NET Core Web API](https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-5636A0?style=for-the-badge) ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-5636A0?style=for-the-badge)
-
-**Engineering practices**  
-![SOLID](https://img.shields.io/badge/SOLID-5636A0?style=for-the-badge) ![Design Patterns](https://img.shields.io/badge/Design%20Patterns-5636A0?style=for-the-badge) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-5636A0?style=for-the-badge)
-
-**Data access & storage**  
-![EF Core](https://img.shields.io/badge/EF%20Core-145D74?style=for-the-badge) ![Dapper](https://img.shields.io/badge/Dapper-145D74?style=for-the-badge) ![SQL Server](https://img.shields.io/badge/SQL%20Server-145D74?style=for-the-badge)
-
-**Frontend**  
-![TypeScript](https://img.shields.io/badge/TypeScript-294B88?style=for-the-badge) ![Angular](https://img.shields.io/badge/Angular-294B88?style=for-the-badge) ![React](https://img.shields.io/badge/React-294B88?style=for-the-badge) ![Next.js](https://img.shields.io/badge/Next.js-294B88?style=for-the-badge)
+- **Backend** — C#, ASP.NET Core Web API, ASP.NET Core MVC, RESTful APIs, JWT, ASP.NET Core Identity, SignalR, GraphQL.
+- **Architecture** — Clean Architecture, Repository Pattern, Specification Pattern, Unit of Work, OOP, SOLID Principles, Design Patterns.
+- **Data** — SQL Server, Entity Framework Core (EF Core), LINQ, ADO.NET, Stored Procedures.
+- **Frontend** — HTML, CSS, JavaScript, TypeScript, jQuery, AJAX, Bootstrap, Angular.
+- **Tools** — Git, GitHub, Docker.
 
 ## Featured projects
 
