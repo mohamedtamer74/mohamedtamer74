@@ -26,9 +26,14 @@
 
 ## Featured projects
 
-### [MobileFix](https://github.com/mohamedtamer74/MobileFix) · Inventory & invoicing
+### MobileFix · Inventory & invoicing
 
-**My contribution** · Developed backend workflows for purchasing, sales, and returns. Implemented inventory calculations and stocktaking.  
+My backend contributions to an inventory and invoicing system for a mobile repair shop chain.
+
+- **Purchasing:** Built purchase invoicing and linked invoices to automatic inventory updates and product pricing.
+- **Sales and returns:** Implemented backend workflows for sales invoices and returns.
+- **Inventory:** Implemented stock calculations and stocktaking workflows.
+
 **Stack** · ASP.NET Core Web API, EF Core, Unit of Work
 
 ### [Waslha](https://github.com/mohamedtamer74/Waslha) · Delivery management platform
