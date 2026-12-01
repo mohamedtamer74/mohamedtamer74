@@ -28,7 +28,7 @@
 
 ### MobileFix · Inventory & invoicing
 
-![Backend contributor](https://img.shields.io/badge/Backend%20contributor-4F46A0?style=flat) ![ASP.NET Core Web API](https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-475569?style=flat) ![EF Core](https://img.shields.io/badge/EF%20Core-475569?style=flat) ![Unit of Work](https://img.shields.io/badge/Unit%20of%20Work-475569?style=flat)
+**Backend contributor** · ASP.NET Core Web API · EF Core · Unit of Work
 
 My backend contributions to an inventory and invoicing system for a mobile repair shop chain.
 
@@ -38,16 +38,20 @@ My backend contributions to an inventory and invoicing system for a mobile repai
 
 ---
 
-### [Waslha](https://github.com/mohamedtamer74/Waslha) · Delivery management platform
+### Waslha · Delivery management platform
 
-![Solo backend](https://img.shields.io/badge/Solo%20backend-145D74?style=flat) ![ASP.NET Core 8](https://img.shields.io/badge/ASP.NET%20Core%208-475569?style=flat) ![Angular 19](https://img.shields.io/badge/Angular%2019-475569?style=flat)
+**Solo backend** · ASP.NET Core 8 · Angular 19
 
 Tracks orders, returns, wallets, and settlements across merchant, courier, admin, and accounting workspaces.
 
+[![View Waslha on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Waslha)
+
 ---
 
-### [Clinic](https://github.com/mohamedtamer74/Clinic) · Clinic management app
+### Clinic · Clinic management app
 
-![Freelance full stack](https://img.shields.io/badge/Freelance%20full%20stack-286249?style=flat) ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-475569?style=flat) ![EF Core](https://img.shields.io/badge/EF%20Core-475569?style=flat) ![SQL Server](https://img.shields.io/badge/SQL%20Server-475569?style=flat)
+**Freelance full stack** · ASP.NET Core MVC · EF Core · SQL Server
 
 Supports appointment booking, reception check-in, doctor queues, prescriptions, and billing.
+
+[![View Clinic on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Clinic)
