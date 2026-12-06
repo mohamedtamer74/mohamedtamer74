@@ -26,6 +26,19 @@
 
 ## Featured projects
 
+### Clinic · Multi-clinic management platform
+
+**Full-stack freelance project** · ASP.NET Core MVC · EF Core · SQL Server · SignalR · Hangfire
+
+I built a bilingual platform that brings clinic onboarding, subscriptions, and day-to-day care into one system, with separate workspaces for platform admins and clinic teams.
+
+- **Clinic onboarding and subscriptions.** Manage clinic creation requests, monthly and annual plans, and time-limited promotions. SignalR delivers alerts for new requests and subscription events, and the platform enforces access at the end of the grace period.
+- **Booking and patient care.** Support both queue-based and timed appointments, reception check-in, weekly doctor calendars, patient visit timelines, and printable prescriptions.
+- **Billing and reporting.** Bill for device sessions and other services, track partial payments, refunds and cash settlements, and review invoice audit history. Reports support Excel exports and print-ready PDF views.
+- **Platform operations.** Track pending requests, expiring subscriptions, and 30- or 90-day trends from an Arabic and English dashboard.
+
+---
+
 ### MobileFix · Inventory & invoicing
 
 **Backend contributor** · ASP.NET Core Web API · EF Core · Unit of Work
@@ -45,16 +58,6 @@ My backend contributions to an inventory and invoicing system for a mobile repai
 Tracks orders, returns, wallets, and settlements across merchant, courier, admin, and accounting workspaces.
 
 [![View Waslha on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Waslha)
-
----
-
-### Clinic · Clinic management
-
-**Freelance full stack** · ASP.NET Core MVC · EF Core · SQL Server
-
-Supports appointment booking, reception check-in, doctor queues, prescriptions, and billing.
-
-[![View Clinic on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Clinic)
 
 ## Experience
 
