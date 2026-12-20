@@ -1,11 +1,64 @@
 ![Mohamed Tamer — Backend .NET Developer](./github-profile-banner.png)
 
-<p align="center">I build ASP.NET Core applications and APIs for delivery and order management, inventory tracking, and clinic operations. I apply SOLID principles and design patterns to keep business logic maintainable.</p>
-<p align="center">I’ve also built projects with Angular.</p>
+<p align="center">I’m Mohamed Tamer Elbahrawy, a .NET backend developer based in Cairo, Egypt. I build REST APIs with C#, ASP.NET Core, EF Core, and SQL Server.</p>
+<p align="center">My work ranges from routing delivery requests between couriers to keeping stock levels in sync with invoices. I also build web applications with ASP.NET Core MVC and Angular.</p>
 <p align="center">
   <a href="https://mohamedtamer.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5636A0?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/mohamedtamer74/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-145D74?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/mohamed-tamer-dotnet/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-145D74?style=for-the-badge"></a>
 </p>
+
+## Featured projects
+
+### Wasalha · Delivery management platform
+
+**Backend developer** · ASP.NET Core 8 Web API · EF Core · SQL Server · Angular 19
+
+I independently built the backend that connects merchants, couriers, dispatchers, and accountants throughout the delivery process.
+
+- **Courier dispatch** — When a courier accepts a request, the system assigns them the order. If they decline, it automatically routes the request to another courier.
+- **Order tracking** — I implemented delivery tracking, returns, and exchanges. The system keeps a status history and records each delivery and return attempt.
+- **Payments** — I built invoicing, wallets, and financial reports. Couriers can collect the full order amount or just the delivery fee, and accountants can review collections and settlements.
+
+[![View Waslha on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Waslha)
+
+---
+
+### Clinic · Multi-clinic management platform
+
+**Freelance full-stack developer** · ASP.NET Core MVC · EF Core · SQL Server · SignalR · Hangfire
+
+I built an Arabic and English platform with separate workspaces for clinic teams and platform administrators.
+
+- **Patient care** — Receptionists can book a time slot or issue a queue number. Family members can share a phone number while keeping separate visit histories and prescriptions.
+- **Subscriptions** — I implemented clinic onboarding, monthly and annual plans, and grace periods. SignalR alerts administrators to new requests and subscription changes.
+- **Billing** — Clinic teams can record partial payments, issue refunds, audit invoice changes, and export reports to Excel or PDF.
+
+---
+
+### MobileFix · Inventory & invoicing
+
+**Backend contributor** · ASP.NET Core Web API · EF Core · Unit of Work
+
+I linked purchase invoices to stock levels and product prices so a single entry updates both. I also built sales and returns workflows, implemented stock calculations, and contributed to stocktaking for a chain of mobile repair shops.
+
+---
+
+### ActiveGym · Gym management
+
+**Independent full-stack developer** · ASP.NET Core MVC
+
+I built tools for coaches to schedule classes, assign workouts and meal plans, and track each member’s progress using exercise logs and InBody measurements.
+
+## Experience
+
+### Backend .NET Developer · El-Mahd Tech Company
+
+![Aug 2024 – Oct 2025](https://img.shields.io/badge/Aug%202024%20%E2%80%93%20Oct%202025-4F46A0?style=flat&logoColor=white)
+
+I developed REST APIs for Wasalha and MobileFix and worked on two other platforms.
+
+- **Restaurant ordering** — I built APIs that select menus by country and apply branch-specific prices and discounts. I secured the React Native app’s endpoints with JWT.
+- **Aman** — I developed customer and driver accounts, trip booking and tracking, payment management, and shipment pickup requests.
 
 ## Technical skills
 
@@ -23,49 +76,6 @@
 
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-475569?style=flat) ![GitHub](https://img.shields.io/badge/GitHub-475569?style=flat) ![Docker](https://img.shields.io/badge/Docker-4F46A0?style=flat)
-
-## Featured projects
-
-### Clinic · Multi-clinic management platform
-
-**Full-stack freelance project** · ASP.NET Core MVC · EF Core · SQL Server · SignalR · Hangfire
-
-I built a bilingual platform that brings clinic onboarding, subscriptions, and day-to-day care into one system, with separate workspaces for platform admins and clinic teams.
-
-- **Clinic onboarding and subscriptions.** Manage clinic creation requests, monthly and annual plans, and time-limited promotions. SignalR delivers alerts for new requests and subscription events, and the platform enforces access at the end of the grace period.
-- **Booking and patient care.** Support both queue-based and timed appointments, reception check-in, weekly doctor calendars, patient visit timelines, and printable prescriptions.
-- **Billing and reporting.** Bill for device sessions and other services, track partial payments, refunds and cash settlements, and review invoice audit history. Reports support Excel exports and print-ready PDF views.
-- **Platform operations.** Track pending requests, expiring subscriptions, and 30- or 90-day trends from an Arabic and English dashboard.
-
----
-
-### MobileFix · Inventory & invoicing
-
-**Backend contributor** · ASP.NET Core Web API · EF Core · Unit of Work
-
-My backend contributions to an inventory and invoicing system for a mobile repair shop chain.
-
-- **Purchasing:** Built purchase invoicing and linked invoices to automatic inventory updates and product pricing.
-- **Sales and returns:** Implemented backend workflows for sales invoices and returns.
-- **Inventory:** Implemented stock calculations and stocktaking workflows.
-
----
-
-### Waslha · Delivery management platform
-
-**Backend** · ASP.NET Core 8 · Angular 19
-
-Tracks orders, returns, wallets, and settlements across merchant, courier, admin, and accounting workspaces.
-
-[![View Waslha on GitHub](https://img.shields.io/badge/View%20repository-4F46A0?style=flat&logo=github&logoColor=white)](https://github.com/mohamedtamer74/Waslha)
-
-## Experience
-
-### Backend .NET Developer · El-Mahd Tech Company
-
-![Aug 2024 – Oct 2025](https://img.shields.io/badge/Aug%202024%20%E2%80%93%20Oct%202025-4F46A0?style=flat&logoColor=white)
-
-Built REST APIs and backend modules for inventory and invoicing, restaurant ordering, ride-hailing, and delivery.
 
 ## Education
 
