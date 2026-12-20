@@ -15,11 +15,25 @@
 
 ## Featured projects
 
+| [Wasalha](https://github.com/mohamedtamer74/Waslha) | Clinic | MobileFix |
+| --- | --- | --- |
+| [![Delivery dashboard](./assets/wasalha-dashboard.png)](./assets/wasalha-dashboard.png) | [![Clinic dashboard](./assets/clinic-dashboard.png)](./assets/clinic-dashboard.png) | [![Warehouse dashboard](./assets/mobilefix-dashboard.png)](./assets/mobilefix-dashboard.png) |
+| Dispatch and settlement | Appointments and billing | Inventory and invoicing |
+
+Select any screenshot to view it at full size.
+
 ### Wasalha · Delivery management platform
 
 **Backend developer** · ASP.NET Core 8 Web API · EF Core · SQL Server · Angular 19
 
-I independently built the backend that connects merchants, couriers, dispatchers, and accountants throughout the delivery process.
+I built the backend that connects merchants, couriers, dispatchers, and accountants. A single order moves from courier assignment to delivery tracking and payment reconciliation.
+
+| Follow an order through the code | What to look for |
+| --- | --- |
+| [Orders API](https://github.com/mohamedtamer74/Waslha/blob/master/Wasalha.Api/Controllers/Orders/OrdersController.cs) | How the API receives order requests |
+| [Order service](https://github.com/mohamedtamer74/Waslha/blob/master/Templete.Application/Services/OrderService/OrderService.cs) | Where the application handles order operations |
+| [Order model](https://github.com/mohamedtamer74/Waslha/blob/master/Templete.Domain/Entities/Orders/Order.cs) | How the domain represents an order |
+| [Settlements API](https://github.com/mohamedtamer74/Waslha/blob/master/Wasalha.Api/Controllers/Transactions/SettlementsController.cs) | How accounting teams access settlements |
 
 - **Courier dispatch** — When a courier accepts a request, the system assigns them the order. If they decline, it automatically routes the request to another courier.
 - **Order tracking** — I implemented delivery tracking, returns, and exchanges. The system keeps a status history and records each delivery and return attempt.
@@ -48,6 +62,19 @@ I built an Arabic and English platform with separate workspaces for clinic teams
 I linked purchase invoices to stock levels and product prices so a single entry updates both. I also built sales and returns workflows, implemented stock calculations, and contributed to stocktaking for a chain of mobile repair shops.
 
 ---
+
+<details>
+<summary>How a purchase updates stock and prices</summary>
+
+```mermaid
+flowchart LR
+    A[Purchase invoice] --> B[Increase warehouse stock]
+    A --> C{Price supplied?}
+    C -->|Yes| D[Update the supplied price]
+    C -->|No| E[Keep the existing price]
+```
+
+</details>
 
 ### ActiveGym · Gym management
 
